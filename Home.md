@@ -41,7 +41,7 @@ Gives the effects of the estrogen pill and the testosterone blocker in the same 
 Gives the effect of enby power; it also gives the effect of resistance I or II depending on bottle size.
 
 ## Bottle of Genderfuild
-Randomly gives the play the effect of either girl power, boy power, or enby power, with random chances to get the other two effects as well.
+Randomly gives the player the effect of either girl power, boy power, or enby power, with random chances to get the other two effects as well.
 
 ## Girl Power and Boy Power Effects
 Both have the same effect of allowing the player to dash around (like in Celeste). Press the jump key while mid-air to boost in the direction you are currently looking.
