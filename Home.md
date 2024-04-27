@@ -3,7 +3,7 @@ The GAHT mod adds gender affirming hormone therapy to Minecraft.
 It is currently a work in progress.
 
 # New Items
-* Estrogen Pill
+* Estrogen Pill ![Image of estrogen pill](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/estrogen_pill.png)
 * Testosterone Blocker
 * Progesterone Capsule
 * Testosterone Gel Capsule
