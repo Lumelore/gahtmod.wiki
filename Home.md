@@ -10,8 +10,8 @@ It is currently a work in progress.
 * Estrogen Blocker ![image of estrogen blocker](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/estrogen_blocker.png)
 * Enby Juice ![image of enby juice](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/enby_juice.png)
 * Large Enby Juice ![image of large enby juice](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/large_enby_juice.png)
-* Vial of Estrogen ![image of vial of estrogen](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/vial_of_estrogen.png)
-* Vial of Testosterone ![image of vial of testosterone](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/vial_of_testosterone.png)
+* Vial of Estrogen ![image of vial of estrogen](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/bottle_of_estrogen.png)
+* Vial of Testosterone ![image of vial of testosterone](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/bottle_of_testosterone.png)
 * Bottle of Genderfluid ![image of bottle of genderfluid](https://github.com/Lumelore/gahtmod/blob/master/src/main/resources/assets/gahtmod/textures/item/bottle_of_genderfluid.png)
 
 ## Estrogen Pill
