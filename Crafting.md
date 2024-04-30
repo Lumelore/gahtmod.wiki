@@ -1,6 +1,6 @@
 All items have shapeless crafting, which means the arrangement you put them in the crafting table doesn't matter.
 
-In Minecraft versions 1.20.4 and below, due to technical reasons, recipes which use "Water Bottle" can actually use any potion.
+Note that recipes which use "Water Bottle" can actually use any potion. This is because recipes do not allow the specification of NBT data or components for ingredients. This will not be fixed unless Minecraft updates how recipes are defined.
 
 ***
 ### Estrogen Pill
@@ -33,7 +33,7 @@ Magma Cream + Nether Wart + Red Dye
 Water Bottle + **3** Testosterone Gel Capsules
 ***
 ### Enby Juice
-Honey Bottle + Amethyst Shard + Black Dye
+Glass Bottle + Honeycomb + String + Amethyst Shard + Black Dye
 
 > Large Enby Juice can be uncrafted to yield **3** bottles of Enby Juice
 ***
