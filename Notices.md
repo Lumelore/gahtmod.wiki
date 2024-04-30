@@ -1,0 +1,1 @@
+If you are updating from version 1.20.4 to 1.20.6 there is a small quirk with the bottle of gender item due to the game changing how it stores data on items. Your effects will still be saved on the item, you will just need to click on it to active the code that converts it to the new data storage system.
