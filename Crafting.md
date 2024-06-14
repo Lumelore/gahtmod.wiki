@@ -8,16 +8,10 @@ Recipes for old versions can be found in the [Legacy Crafting](#legacy-crafting)
 ### Estrogen Pill
 Breeze Rod + Sugar + Light Blue Dye
 > **4** Wind Charges can be used in place of the Breeze Rod
-
-For Minecraft 1.20.x and below:
-Prismarine Shard + Sugar + Light Blue Dye
 ***
 ### Testosterone Blocker
 Breeze Rod + Nether Wart + White Dye
 > **4** Wind Charges can be used in place of the Breeze Rod
-
-For Minecraft 1.20.x and below:
-Prismarine Shard + Nether Wart + White Dye
 ***
 ### Progesterone Capsule
 Estrogen Pill + Testosterone Blocker + Popped Chorus Fruit
