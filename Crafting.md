@@ -6,6 +6,7 @@ Note that recipes which use "Water Bottle" can actually use any potion. This is 
 ### Estrogen Pill
 For Minecraft 1.21 and above:
 Breeze Rod + Sugar + Light Blue Dye
+> 4 Wind Charges can be used in place of the Breeze Rod
 
 For Minecraft 1.20.x and below:
 Prismarine Shard + Sugar + Light Blue Dye
@@ -13,6 +14,7 @@ Prismarine Shard + Sugar + Light Blue Dye
 ### Testosterone Blocker
 For Minecraft 1.21 and above:
 Breeze Rod + Nether Wart + White Dye
+> 4 Wind Charges can be used in place of the Breeze Rod
 
 For Minecraft 1.20.x and below:
 Prismarine Shard + Nether Wart + White Dye
